@@ -290,14 +290,11 @@
   <ul>
 
 
-  <li> Developed a novel hash algorithm based on the Collatz Conjecture, leveraging its conditional branching structure to create a 
-    complex and secure one-way function. This approach introduces significant computational challenges, making it a promising
-    candidate for password security and PRNG.</li>
+<li>Designed and proposed a novel salted, memory-hard password hashing scheme built using the <i>3x + 1 Collatz step</i> as its sole non-linear primitive. 
+  Introduced <b>CW-1024</b>, a custom 1024-bit permutation featuring 16 rounds of sequential word updates with rotated-neighbour mixing, alongside a sponge-based hash construction.</li>
 
-  <li> Conducted an in-depth analysis demonstrating the exponential dependence between conditional branching and computational 
-    cost in the Collatz function. This analysis supports the potential of the Collatz Conjecture as a robust foundation for 
-    cryptographic functions and opens avenues for further research in optimizing performance and testing resistance to 
-    cryptographic attacks. </li>
+<li>Conducted extensive cryptanalysis of the proposed construction, including differential, linear, algebraic, and structural analysis. Evaluated diffusion, avalanche,
+  and bit-independence properties, identifying differential trails across up to 4 rounds of the 16-round permutation and demonstrating complete diffusion after 3 rounds.</li>
 
   </ul>
 </ul>
