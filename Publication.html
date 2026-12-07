@@ -297,17 +297,20 @@ Framework</a>
     <a href="https://eprint.iacr.org/2025/1606" rel="permalink" target="_blank">Turning the Collatz Wheel: A Memory-Hard Password Hash Built from the 3x + 1 Step Alone</a>
     </h3>
     
-    <p>In this paper, we introduce a new hash algorithm in that we used the Collatz
-problem, focusing on its conditional branching structure, an element often overlooked despite the fame
-of the 3x + 1 conjecture. This hash algorithm takes an arbitrary-length input and produces a fixedlength 256/384/512 bit output. The presented hash algorithm is in the category of One-Way
-Hash Function (OWHF), and this hash algorithm is designed by focusing on its use in password storing,
-PRNG etc.
-Until now, quantum computers also didn’t show any speedup in the Collatz conjectures problem, so
-still the proving and disproving of the Collatz conjecture is a big question, so we believe that there is
-no structural attack on this hash algorithm.
+  <p>
+In this paper, we introduce a novel salted, memory-hard password hashing scheme built using the
+3x + 1 Collatz step as its sole non-linear primitive. The construction introduces <b>CW-1024</b>, a custom
+1024-bit permutation consisting of 16 rounds of sequential word updates, and a sponge-based hash construction
+(<b>CWH</b>). We further develop an Argon2id-style password hashing mode designed to increase the computational
+and memory costs of password-guessing attacks.
 
-
-    </p>
+We conduct an extensive cryptanalytic evaluation, including differential, linear, algebraic, and structural
+analysis, along with diffusion, avalanche, and bit-independence testing. Our experiments show complete diffusion
+after three rounds, while the best identified differential trails extend across up to four rounds. The security
+of the full construction remains a research conjecture requiring independent cryptanalysis; its memory-hardness
+and resistance to structural attacks have not been formally established. Therefore, CWP-1 is presented as a
+candidate for further research rather than a replacement for established password hashing standards such as Argon2id.
+</p>
 
         
 
